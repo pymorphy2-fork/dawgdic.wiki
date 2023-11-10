@@ -13,12 +13,12 @@ so its retrieval speed is as fast as that of **Darts**,
 a library for building and accessing double-array tries.
 
   * Documentation
-    * [Readme](Readme.md): Please read this document first.
-      * [HowToBuild](HowToBuild.md): Examples to build a dictionary from a sorted lexicon.
-      * [HowToLookup](HowToLookup.md): Examples to lookup keys in a dictionary.
-      * [HowToComplete](HowToComplete.md): Examples to complete keys from a given prefix.
-    * [Interface](Interface.md): This document describes class interfaces.
-    * [Algorithm](Algorithm.md): This document describes algorightms (to be written).
+    * [Readme](Readme): Please read this document first.
+      * [HowToBuild](HowToBuild): Examples to build a dictionary from a sorted lexicon.
+      * [HowToLookup](HowToLookup): Examples to lookup keys in a dictionary.
+      * [HowToComplete](HowToComplete): Examples to complete keys from a given prefix.
+    * [Interface](Interface): This document describes class interfaces.
+    * [Algorithm](Algorithm): This document describes algorightms (to be written).
 
 
 ---
